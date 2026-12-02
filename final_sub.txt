@@ -94,12 +94,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "www.visa.com",
-            "port": 80,
+            "address": "172.66.214.38",
+            "port": 2096,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -110,9 +110,16 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "show": false,
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-1"
@@ -126,12 +133,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "cis.visa.com",
-            "port": 8080,
+            "address": "104.18.38.226",
+            "port": 443,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -142,9 +149,16 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "show": false,
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-2"
@@ -158,12 +172,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "africa.visa.com",
-            "port": 8880,
+            "address": "172.64.229.101",
+            "port": 443,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -174,9 +188,16 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "show": false,
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-3"
@@ -190,12 +211,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "www.visa.com.sg",
-            "port": 2052,
+            "address": "172.67.251.77",
+            "port": 2083,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -206,9 +227,16 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "show": false,
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-4"
@@ -222,12 +250,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "www.visaeurope.at",
-            "port": 2082,
+            "address": "172.66.208.178",
+            "port": 2096,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -238,9 +266,16 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "show": false,
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-5"
@@ -254,12 +289,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "www.visa.com.mt",
-            "port": 2086,
+            "address": "172.66.214.59",
+            "port": 8443,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -270,9 +305,16 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "show": false,
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-6"
@@ -286,12 +328,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "qa.visamiddleeast.com",
-            "port": 2095,
+            "address": "104.19.53.93",
+            "port": 2096,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -302,9 +344,16 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "show": false,
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-7"
@@ -318,12 +367,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "usa.visa.com",
-            "port": 443,
+            "address": "104.17.136.248",
+            "port": 2053,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -334,16 +383,16 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
         },
         "security": "tls",
         "tlsSettings": {
           "allowInsecure": false,
           "show": false,
-          "serverName": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev",
-          "fingerprint": "randomized"
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-8"
@@ -357,12 +406,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "myanmar.visa.com",
-            "port": 8443,
+            "address": "104.17.137.55",
+            "port": 2096,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -373,16 +422,16 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
         },
         "security": "tls",
         "tlsSettings": {
           "allowInsecure": false,
           "show": false,
-          "serverName": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev",
-          "fingerprint": "randomized"
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-9"
@@ -396,12 +445,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "www.visa.com.tw",
-            "port": 2053,
+            "address": "162.159.138.100",
+            "port": 2096,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -412,16 +461,16 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
         },
         "security": "tls",
         "tlsSettings": {
           "allowInsecure": false,
           "show": false,
-          "serverName": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev",
-          "fingerprint": "randomized"
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-10"
@@ -435,12 +484,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "www.visaeurope.ch",
-            "port": 2083,
+            "address": "172.67.154.209",
+            "port": 443,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -451,16 +500,16 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
         },
         "security": "tls",
         "tlsSettings": {
           "allowInsecure": false,
           "show": false,
-          "serverName": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev",
-          "fingerprint": "randomized"
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-11"
@@ -474,12 +523,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "www.visa.com.br",
+            "address": "104.18.39.183",
             "port": 2087,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -490,16 +539,16 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
         },
         "security": "tls",
         "tlsSettings": {
           "allowInsecure": false,
           "show": false,
-          "serverName": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev",
-          "fingerprint": "randomized"
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-12"
@@ -513,12 +562,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "www.visasoutheasteurope.com",
-            "port": 2096,
+            "address": "172.67.154.251",
+            "port": 2083,
             "users": [
               {
                 "encryption": "none",
-                "id": "0223dcd0-7112-4d5f-9611-a84f17418c14",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
                 "level": 8
               }
             ]
@@ -529,19 +578,136 @@
         "network": "ws",
         "wsSettings": {
           "headers": {
-            "Host": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev"
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
           },
-          "path": "/?ed=2560"
+          "path": "/"
         },
         "security": "tls",
         "tlsSettings": {
           "allowInsecure": false,
           "show": false,
-          "serverName": "rayan63-1tjy5eqc-v1.rayan-63.workers.dev",
-          "fingerprint": "randomized"
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-13"
+    },
+    {
+      "mux": {
+        "concurrency": -1,
+        "enabled": false
+      },
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.16.243.27",
+            "port": 2096,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
+                "level": 8
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "wsSettings": {
+          "headers": {
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
+          },
+          "path": "/"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "show": false,
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
+        }
+      },
+      "tag": "proxy-14"
+    },
+    {
+      "mux": {
+        "concurrency": -1,
+        "enabled": false
+      },
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "172.66.208.131",
+            "port": 8443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
+                "level": 8
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "wsSettings": {
+          "headers": {
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
+          },
+          "path": "/"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "show": false,
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
+        }
+      },
+      "tag": "proxy-15"
+    },
+    {
+      "mux": {
+        "concurrency": -1,
+        "enabled": false
+      },
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.19.39.154",
+            "port": 8443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "eb95d3db-aee1-47e6-a57a-cbb59014e47d",
+                "level": 8
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "wsSettings": {
+          "headers": {
+            "Host": "edmahdige.jablp8e8wqfewvp70fp.workers.dev"
+          },
+          "path": "/"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "show": false,
+          "serverName": "edmahdige.jablp8e8wqfewvp70fp.workers.dev",
+          "fingerprint": "chrome"
+        }
+      },
+      "tag": "proxy-16"
     },
     {
       "protocol": "freedom",
